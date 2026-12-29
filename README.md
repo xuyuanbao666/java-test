@@ -53,17 +53,18 @@
 
 ## 运行环境
 
-- **JDK**: 8+
+- **JDK**: 17（与 CI 一致；部分课程使用 Java 文本块，不能用 JDK 8 编译）
 - **IDE**: VS Code (with Java Extension Pack)
 
 ## 快速开始
 
 ```bash
 # 编译
-javac src/Lesson01_Variables.java
+mkdir -p build/classes
+javac -encoding UTF-8 -d build/classes src/*.java
 
 # 运行
-java -cp src Lesson01_Variables
+java -cp build/classes Lesson01_Variables
 ```
 
 ## 学习建议
