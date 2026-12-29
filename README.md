@@ -67,6 +67,34 @@ javac -encoding UTF-8 -d build/classes src/*.java
 java -cp build/classes Lesson01_Variables
 ```
 
+## 21 个自测练习
+
+先阅读对应示例，再在独立文件中实现练习。下表给出验收条件，便于将结果写成断言。第 20、21 课需要自行准备测试数据库和构建工具。
+
+| 课次 | 动手任务 | 验收条件 |
+| --- | --- | --- |
+| [01](src/Lesson01_Variables.java) | 用 int 记录 125 分钟，换算成小时和分钟 | 2 小时 5 分 |
+| [02](src/Lesson02_Operators.java) | 用整数除法和浮点除法分别计算 7 除以 2 | 3 和 3.5 |
+| [03](src/Lesson03_IfElse.java) | 实现含边界的及格判断，测试 59 和 60 | 不及格、及格 |
+| [04](src/Lesson04_Loop.java) | 用循环累加 1 到 100 内的偶数 | 2550 |
+| [05](src/Lesson05_Array.java) | 找出数组 [-7, -2, -8] 的最大值 | -2 |
+| [06](src/Lesson06_Method.java) | 重载 area，分别求边长 4 的正方形和 3×5 矩形面积 | 16 和 15 |
+| [07](src/Lesson07_ClassAndObject.java) | 创建两本不同的 Book，只改第一本的标题 | 第二本的标题保持原值 |
+| [08](src/Lesson08_Encapsulation.java) | 给余额写校验，余额 20 时尝试取出 30 | 操作失败，余额仍为 20 |
+| [09](src/Lesson09_Inheritance.java) | 让子类复用父类的 name 属性并添加年级 | 打印“小林，三年级” |
+| [10](src/Lesson10_Polymorphism.java) | 用同一父类引用依次调用猫和狗的发声方法 | 依次输出“喵”“汪” |
+| [11](src/Lesson11_Interface.java) | 实现 Discount 接口，用整数分计算八折 | 原价 1000 分，应付 800 分 |
+| [12](src/Lesson12_AbstractClass.java) | 给抽象 Shape 实现一个底 6 高 4 的三角形子类 | 面积为 12 |
+| [13](src/Lesson13_CommonClasses.java) | 用 StringBuilder 反转字符串 Java17 | 71avaJ |
+| [14](src/Lesson14_Exception.java) | 解析 42、x、0，捕获非法数字后继续 | 两个有效数，和为 42 |
+| [15](src/Lesson15_FileIO.java) | 用 UTF-8 在临时文件写入两行中文再读回 | 恰好两行，文本一致，最后删除临时文件 |
+| [16](src/Lesson16_Collection.java) | 用 Map 统计 a、b、a 出现次数 | a 为 2 次，b 为 1 次 |
+| [17](src/Lesson17_Generic.java) | 写泛型方法返回非空列表的首项，分别传字符串和整数 | 结果保留各自类型，无强制转换 |
+| [18](src/Lesson18_Multithreading.java) | 两个线程各对同一个 AtomicInteger 加 1000 次，再 join | 多次执行结果均为 2000 |
+| [19](src/Lesson19_Network.java) | 仅在本机回环地址启动回声服务，端口由系统分配 | 发送 ping，收到 ping，关闭连接后退出 |
+| [20](src/Lesson20_JDBC.java) | 在测试数据库中用参数化查询按主键查记录 | 存在的主键返回一条，不存在时返回零条 |
+| [21](src/Lesson21_BuildTools.java) | 在独立练习目录用 Maven 或 Gradle 编译同一个 Hello 类 | 清理后重新构建成功，运行输出 Hello |
+
 ## 学习建议
 
 1. **按顺序学习** — 课程由浅入深，建议从 Lesson 01 开始
