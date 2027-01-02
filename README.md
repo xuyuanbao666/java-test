@@ -120,6 +120,8 @@ java -cp build/classes Lesson01_Variables
 | [20](src/Lesson20_JDBC.java) | 在测试数据库中用参数化查询按主键查记录 | 存在的主键返回一条，不存在时返回零条 |
 | [21](src/Lesson21_BuildTools.java) | 在独立练习目录用 Maven 或 Gradle 编译同一个 Hello 类 | 清理后重新构建成功，运行输出 Hello |
 
-## 许可
+## 许可范围
 
-原项目声明采用 MIT 许可。
+本项目原创的 Java 示例、配套练习和讲解采用 [MIT 许可证](LICENSE)。复用示例或分发实质性代码片段时，请附上版权与许可声明。
+
+JDK、数据库驱动和外部工具保留各自的许可。

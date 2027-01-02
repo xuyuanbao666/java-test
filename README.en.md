@@ -62,4 +62,10 @@ Start with syntax in lessons 1–6, then work through objects in 7–12 and core
 | [20 · JDBC](src/Lesson20_JDBC.java) | Use a parameterized lookup against a test database. Verify one row and no rows. |
 | [21 · Build tools](src/Lesson21_BuildTools.java) | Build a separate Hello class with Maven or Gradle and repeat from a clean build. |
 
-The repository also includes [App.java](src/App.java). The original README declares the MIT license.
+The repository also includes [App.java](src/App.java).
+
+## License
+
+The original Java examples, exercises and explanations are covered by the [MIT License](LICENSE). Include the copyright and permission notices with copies or substantial portions of the material.
+
+The JDK, database drivers and external tools retain their own licenses.
