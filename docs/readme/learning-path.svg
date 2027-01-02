@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Java · 21 lessons</title>
+    <desc id="desc">Lessons 1–6 cover syntax, 7–12 objects, 13–18 core APIs and 19–21 networking, JDBC and build tools.</desc>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="0">
+    <stop stop-color="#f7f7ee"/>
+    <stop offset="1" stop-color="#e5f3f4"/>
+    </linearGradient>
+    <clipPath id="frame">
+    <rect width="1080" height="252" rx="18"/>
+    </clipPath>
+
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="252" fill="url(#base)"/>
+    <text x="47" y="49" fill="#447679" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="3">JAVA    /    JDK 17</text>
+    <text x="43" y="114" fill="#133e48" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="600" text-anchor="start" letter-spacing="0">21 lessons</text>
+    <text x="45" y="159" fill="#38585e" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">21 practice tasks</text>
+    <text x="370" y="75" fill="#247c77" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" text-anchor="start" letter-spacing="0">Syntax</text>
+    <text x="370" y="121" fill="#113846" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">01–06</text>
+    <rect x="370" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.65"/>
+    <rect x="392" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.7083333333333334"/>
+    <rect x="414" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.7666666666666667"/>
+    <rect x="436" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.825"/>
+    <rect x="458" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.8833333333333333"/>
+    <rect x="480" y="150" width="17" height="32" rx="4" fill="#247c77" stroke="none" stroke-width="1" opacity="0.9416666666666667"/>
+    <text x="539" y="75" fill="#3565a9" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" text-anchor="start" letter-spacing="0">Objects</text>
+    <text x="539" y="121" fill="#113846" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">07–12</text>
+    <rect x="539" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.65"/>
+    <rect x="561" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.7083333333333334"/>
+    <rect x="583" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.7666666666666667"/>
+    <rect x="605" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.825"/>
+    <rect x="627" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.8833333333333333"/>
+    <rect x="649" y="150" width="17" height="32" rx="4" fill="#3565a9" stroke="none" stroke-width="1" opacity="0.9416666666666667"/>
+    <text x="708" y="75" fill="#655898" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" text-anchor="start" letter-spacing="0">Core APIs</text>
+    <text x="708" y="121" fill="#113846" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">13–18</text>
+    <rect x="708" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.65"/>
+    <rect x="730" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.7083333333333334"/>
+    <rect x="752" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.7666666666666667"/>
+    <rect x="774" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.825"/>
+    <rect x="796" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.8833333333333333"/>
+    <rect x="818" y="150" width="17" height="32" rx="4" fill="#655898" stroke="none" stroke-width="1" opacity="0.9416666666666667"/>
+    <text x="877" y="75" fill="#ae572d" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" text-anchor="start" letter-spacing="0">Applied</text>
+    <text x="877" y="121" fill="#113846" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">19–21</text>
+    <rect x="877" y="150" width="17" height="32" rx="4" fill="#ae572d" stroke="none" stroke-width="1" opacity="0.65"/>
+    <rect x="899" y="150" width="17" height="32" rx="4" fill="#ae572d" stroke="none" stroke-width="1" opacity="0.7666666666666667"/>
+    <rect x="921" y="150" width="17" height="32" rx="4" fill="#ae572d" stroke="none" stroke-width="1" opacity="0.8833333333333333"/>
+    <path d="M46 210L1027 210" fill="none" stroke="#9cb9b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <circle cx="370" cy="210" r="5" fill="#247c77" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="539" cy="210" r="5" fill="#3565a9" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="708" cy="210" r="5" fill="#655898" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="877" cy="210" r="5" fill="#ae572d" stroke="none" stroke-width="1" opacity="1"/>
+  </g>
+</svg>

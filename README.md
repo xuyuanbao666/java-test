@@ -1,6 +1,47 @@
-# Java 学习练习代码
+<h1 align="center">Java 入门 · 21 课</h1>
 
-从零开始系统学习 Java 编程，涵盖基础语法、面向对象、高级特性和实际应用。
+<p align="center">每课都有可读的源文件和一道自测题。先预测结果，运行程序，再用一个边界值检验自己的理解。</p>
+
+<p align="center">
+  <a href="src/Lesson01_Variables.java">第一课</a> &nbsp;·&nbsp; <a href="https://github.com/xuyuanbao666/java-test/releases/tag/v1.0.0">源码包</a> &nbsp;·&nbsp; <a href="https://github.com/xuyuanbao666/java-test/actions/workflows/checks.yml">JDK 17 编译记录</a> &nbsp;·&nbsp; <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <img src="docs/readme/learning-path.svg" width="100%" alt="21 课路线。第 1 到 6 课学语法，7 到 12 课学对象，13 到 18 课学常用 API，19 到 21 课练网络、数据库和构建工具。">
+</p>
+
+## 跑通第一课
+
+使用 JDK 17，与 [编译检查](https://github.com/xuyuanbao666/java-test/actions/workflows/checks.yml) 保持一致。下载源码，在包含 `src/` 的仓库根目录执行下面的命令。部分示例使用文本块，JDK 8 无法编译整套课程。
+
+**macOS / Linux**
+
+```sh
+mkdir -p build/classes
+javac -encoding UTF-8 -d build/classes src/*.java
+java -cp build/classes Lesson01_Variables
+```
+
+<details>
+<summary>Windows PowerShell 命令</summary>
+
+```powershell
+New-Item -ItemType Directory -Force -Path build/classes | Out-Null
+$files = (Get-ChildItem -Path src -Filter '*.java' -File).FullName
+javac -encoding UTF-8 -d build/classes $files
+java -cp build/classes Lesson01_Variables
+```
+
+</details>
+
+在 [变量和数据类型](src/Lesson01_Variables.java) 的输出中找到 `98.6°F = 37.0°C`，再把输入改成 `32`，重新编译后应得到 `0.0°C`。继续下一课时，把运行命令最后的类名换成 `Lesson02_Operators`。
+
+## 选一段开始
+
+- **第一次写 Java**　先学 01–06。尝试修正“全负数数组求最大值”里初始值取 0 的错误。
+- **理解对象如何协作**　学 07–12。试着用同一个接口实现两种折扣。
+- **处理数据和并发**　学 13–18。比较普通计数器和原子计数器的结果。
+- **连接外部资源**　学 19–21。网络、数据库与构建工具的练习需要额外环境，请用本机示例与测试数据。
 
 ## 课程目录
 
@@ -8,7 +49,7 @@
 
 | 课程 | 文件 | 内容 |
 |------|------|------|
-| Lesson 01 | [变量与数据类型](src/Lesson01_Variables.java) | int、double、char、boolean、String 等基本数据类型 |
+| Lesson 01 | [变量与数据类型](src/Lesson01_Variables.java) | 基本类型 int、double、char、boolean 与引用类型 String |
 | Lesson 02 | [运算符](src/Lesson02_Operators.java) | 算术、比较、逻辑、赋值运算符 |
 | Lesson 03 | [条件判断](src/Lesson03_IfElse.java) | if-else、switch-case 语句 |
 | Lesson 04 | [循环结构](src/Lesson04_Loop.java) | for、while、do-while、break、continue |
@@ -51,22 +92,6 @@
 |------|------|
 | [App.java](src/App.java) | 综合应用示例 |
 
-## 运行环境
-
-- **JDK**: 17（与 CI 一致；部分课程使用 Java 文本块，不能用 JDK 8 编译）
-- **IDE**: VS Code (with Java Extension Pack)
-
-## 快速开始
-
-```bash
-# 编译
-mkdir -p build/classes
-javac -encoding UTF-8 -d build/classes src/*.java
-
-# 运行
-java -cp build/classes Lesson01_Variables
-```
-
 ## 21 个自测练习
 
 先阅读对应示例，再在独立文件中实现练习。下表给出验收条件，便于将结果写成断言。第 20、21 课需要自行准备测试数据库和构建工具。
@@ -95,13 +120,6 @@ java -cp build/classes Lesson01_Variables
 | [20](src/Lesson20_JDBC.java) | 在测试数据库中用参数化查询按主键查记录 | 存在的主键返回一条，不存在时返回零条 |
 | [21](src/Lesson21_BuildTools.java) | 在独立练习目录用 Maven 或 Gradle 编译同一个 Hello 类 | 清理后重新构建成功，运行输出 Hello |
 
-## 学习建议
+## 许可
 
-1. **按顺序学习** — 课程由浅入深，建议从 Lesson 01 开始
-2. **动手实践** — 每个示例都可以直接运行，修改参数观察变化
-3. **理解注释** — 代码中有详细的中文注释，帮助理解每个知识点
-4. **举一反三** — 尝试修改示例代码，实现自己的想法
-
-## License
-
-MIT
+原项目声明采用 MIT 许可。
